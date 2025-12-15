@@ -13,7 +13,6 @@ export const AuthProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    // Initialize default credentials
     if (!localStorage.getItem('users')) {
       localStorage.setItem('users', JSON.stringify([
         { id: 1, username: 'admin', password: 'admin123', role: 'admin' },

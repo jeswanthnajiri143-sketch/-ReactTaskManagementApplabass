@@ -27,18 +27,18 @@ const UserDashboard = () => {
 
   return (
     <div className="user-dashboard">
-      <h2>Welcome, {user.username}!</h2>
+      <h1>Welcome, {user.username}!</h1>
       {message && <div className="success">{message}</div>}
       
       <div className="tasks-section">
-        <h3>Your Tasks ({tasks.length})</h3>
+        <h1>Your Tasks ({tasks.length})</h1>
         {tasks.length === 0 ? (
           <p>No tasks assigned to you.</p>
         ) : (
           <div className="user-tasks">
             {tasks.map(task => (
               <div key={task.id} className="user-task">
-                <h4>{task.title}</h4>
+                <h1>{task.title}</h1>
                 <p>{task.description}</p>
                 <div className="task-actions">
                   <span className={`status ${task.status.toLowerCase()}`}>

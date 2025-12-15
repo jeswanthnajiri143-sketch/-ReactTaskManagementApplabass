@@ -25,7 +25,7 @@ const UserCard = ({ user, onTaskReassigned }) => {
       className={`user-card ${isOver ? 'drag-over' : ''}`}
     >
       <div className="user-avatar">👤</div>
-      <h4>{user.username}</h4>
+      <h1>{user.username}</h1>
       <div className="drop-zone">
         {isOver ? 'Drop here to assign!' : 'Drop tasks here'}
       </div>
@@ -39,7 +39,7 @@ const UserCard = ({ user, onTaskReassigned }) => {
 const UserList = ({ users, onTaskReassigned }) => {
   return (
     <div className="user-list">
-      <h3>👥 Users ({users.filter(u => u.role === 'user').length})</h3>
+      <h1>👥 Users ({users.filter(u => u.role === 'user').length})</h1>
       <div className="users-container">
         {users.filter(u => u.role === 'user').map(user => (
           <UserCard 
