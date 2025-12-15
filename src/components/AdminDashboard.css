@@ -1,0 +1,26 @@
+.admin-dashboard { 
+    background: #f8f9fa; 
+    padding: 2rem; 
+    border-radius: 8px; 
+    margin-bottom: 2rem; 
+}
+.admin-title {
+  font-size: 30px;
+  color: #ea580c;
+  font-weight: 500;
+}
+@media screen and (max-width: 767px) {
+  .admin-title {
+    font-size: 36px;
+  }
+}
+.boards { 
+  display: grid; 
+  grid-template-columns: 2fr 1fr; 
+  gap: 2rem; 
+  min-height: 500px;
+}
+
+@media (max-width: 768px) { 
+  .boards { grid-template-columns: 1fr; } 
+}

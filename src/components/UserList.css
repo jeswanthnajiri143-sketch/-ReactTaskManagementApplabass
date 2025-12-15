@@ -1,0 +1,13 @@
+.user-card {
+     background: #e3f2fd; 
+     padding: 1.5rem; 
+     margin: 1rem 0; 
+     border-radius: 8px; 
+     border: 2px dashed #2196f3; 
+     text-align: center; 
+     transition: all 0.3s; 
+}
+.user-card.drag-over { 
+    background: #bbdefb; 
+    border-color: #1976d2; 
+}
